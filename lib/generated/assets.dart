@@ -4,6 +4,33 @@ import 'package:flutter/widgets.dart';
 
 class Assets {
   Assets._();
+
+  static const $AssetsImagesGen images = $AssetsImagesGen();
+}
+
+class $AssetsImagesGen {
+  const $AssetsImagesGen();
+
+  final AssetGenImage islamilogo = const AssetGenImage(
+    'assets/images/islamilogo.png',
+  );
+  final AssetGenImage page2 = const AssetGenImage('assets/images/page2.png');
+  final AssetGenImage page22x = const AssetGenImage(
+    'assets/images/page2@2x.png',
+  );
+  final AssetGenImage page23x = const AssetGenImage(
+    'assets/images/page2@3x.png',
+  );
+  final AssetGenImage routeLogo = const AssetGenImage(
+    'assets/images/route_logo.png',
+  );
+  final AssetGenImage splash = const AssetGenImage('assets/images/splash.png');
+  final AssetGenImage splashscreen = const AssetGenImage(
+    'assets/images/splashscreen.png',
+  );
+  final AssetGenImage welcome = const AssetGenImage(
+    'assets/images/welcome.png',
+  );
 }
 
 class AssetGenImage {
