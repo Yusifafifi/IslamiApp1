@@ -11,23 +11,52 @@ class Assets {
 class $AssetsImagesGen {
   const $AssetsImagesGen();
 
+  final AssetGenImage hadethBg = const AssetGenImage(
+    'assets/images/hadeth_bg.png',
+  );
+  final AssetGenImage iconHadith = const AssetGenImage(
+    'assets/images/icon_hadith.png',
+  );
+  final AssetGenImage iconMost = const AssetGenImage(
+    'assets/images/icon_most.png',
+  );
+  final AssetGenImage iconNum = const AssetGenImage(
+    'assets/images/icon_num.png',
+  );
+  final AssetGenImage iconQuran = const AssetGenImage(
+    'assets/images/icon_quran.png',
+  );
+  final AssetGenImage iconRadio = const AssetGenImage(
+    'assets/images/icon_radio.png',
+  );
+  final AssetGenImage iconSebha = const AssetGenImage(
+    'assets/images/icon_sebha.png',
+  );
+  final AssetGenImage islami = const AssetGenImage('assets/images/islami.png');
   final AssetGenImage islamilogo = const AssetGenImage(
     'assets/images/islamilogo.png',
   );
   final AssetGenImage page2 = const AssetGenImage('assets/images/page2.png');
-  final AssetGenImage page22x = const AssetGenImage(
-    'assets/images/page2@2x.png',
+  final AssetGenImage page3 = const AssetGenImage('assets/images/page3.png');
+  final AssetGenImage page4 = const AssetGenImage('assets/images/page4.png');
+  final AssetGenImage quranBg = const AssetGenImage(
+    'assets/images/quran_bg.png',
   );
-  final AssetGenImage page23x = const AssetGenImage(
-    'assets/images/page2@3x.png',
+  final AssetGenImage radioBg = const AssetGenImage(
+    'assets/images/radio_bg.png',
   );
   final AssetGenImage routeLogo = const AssetGenImage(
     'assets/images/route_logo.png',
+  );
+  final AssetGenImage sebhaBg = const AssetGenImage(
+    'assets/images/sebha_bg.png',
   );
   final AssetGenImage splash = const AssetGenImage('assets/images/splash.png');
   final AssetGenImage splashscreen = const AssetGenImage(
     'assets/images/splashscreen.png',
   );
+  final AssetGenImage time = const AssetGenImage('assets/images/time.png');
+  final AssetGenImage timeBg = const AssetGenImage('assets/images/time_bg.png');
   final AssetGenImage welcome = const AssetGenImage(
     'assets/images/welcome.png',
   );

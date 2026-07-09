@@ -17,7 +17,7 @@ class IntroAppState extends State<IntroApp> {
   void _onIntroEnd(BuildContext context) {
     Navigator.of(
       context,
-    ).pushReplacement(MaterialPageRoute(builder: (_) => const HomeScreen()));
+    ).pushReplacement(MaterialPageRoute(builder: (_) => HomeScreen()));
   }
 
   @override
