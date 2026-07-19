@@ -36,9 +36,34 @@ class AppStyle {
     fontWeight: FontWeight.bold,
     color: AppColor.goldColor,
   );
+  static TextStyle bold20Gold = GoogleFonts.elMessiri(
+    fontSize: 20,
+    fontWeight: FontWeight.bold,
+    color: AppColor.goldColor,
+  );
   static TextStyle bold14Black = GoogleFonts.elMessiri(
     fontSize: 14,
     fontWeight: FontWeight.bold,
     color: AppColor.blackColor,
+  );
+  static TextStyle bold16Black = GoogleFonts.elMessiri(
+    fontSize: 16,
+    fontWeight: FontWeight.bold,
+    color: AppColor.blackColor,
+  );
+  static TextStyle sebhaTitle = TextStyle(
+    fontSize: 36,
+    fontWeight: FontWeight.bold,
+    color: AppColor.witheColor,
+  );
+  static TextStyle bold20Black = GoogleFonts.elMessiri(
+    fontSize: 20,
+    fontWeight: FontWeight.bold,
+    color: AppColor.blackColor,
+  );
+  static TextStyle bold24Gold2 = GoogleFonts.elMessiri(
+    fontSize: 24,
+    fontWeight: FontWeight.bold,
+    color: AppColor.goldColor2,
   );
 }

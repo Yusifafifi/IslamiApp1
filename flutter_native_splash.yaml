@@ -7,7 +7,6 @@ flutter_native_splash:
   # dart run flutter_native_splash:create
   # or if you place this not in pubspec.yaml and not in flutter_native_splash.yaml:
   # dart run flutter_native_splash:create -p ../your-filepath.yaml
-  # 3. voila, done!
 
   # NOTES:
   # - in case you got some trouble, cleaning up flutter project might help:
@@ -53,8 +52,8 @@ flutter_native_splash:
   background_image: "assets/images/splashscreen.png" #========[REQUIRED]============
   background_image_dark: "assets/images/splashscreen.png"
   # platform-specific background_image. will override general background_image if active:
-  #background_image_android:      "assets/background-android.png"
-  #background_image_dark_android: "assets/dark-background-android.png"
+    #background_image_android:      "assets/images/splashscreen.png"
+    #background_image_dark_android: "assets/images/splashscreen.png"
   #background_image_ios:          "assets/background-ios.png"
   #background_image_dark_ios:     "assets/dark-background-ios.png"
   #background_image_web:          "assets/background-web.png"
@@ -63,11 +62,11 @@ flutter_native_splash:
   # general image for all platform (except android 12+):
   # allows you to specify an image used in the splash screen. It must be a
   # png file and should be sized for 4x pixel density.
-  #image:                assets/splash.png
-  #image_dark:          assets/splash-invert.png
+    #image:                assets/images/splash.png
+    #image_dark:        assets/images/splash.png
   # platform-specific image. will override general image if active:
-  #image_android:       assets/splash-android.png
-  #image_dark_android:  assets/splash-invert-android.png
+    #image_android:      assets/images/splash.png
+    #image_dark_android: assets/images/splash.png
   #image_ios:           assets/splash-ios.png
   #image_dark_ios:      assets/splash-invert-ios.png
   #image_web:           assets/splash-web.gif
@@ -85,8 +84,8 @@ flutter_native_splash:
 
   # general branding for all platform (except android 12+):
   # allows you to specify an image used as branding in the splash screen. should be png.
-  #branding:      assets/dart.png
-  #branding_dark: assets/dart_dark.png
+    #branding:     assets/images/splash.png
+    #branding_dark: assets/images/splash.png
   # platform-specific branding. will override general branding if active:
   #branding_android:      assets/brand-android.png
   #branding_dark_android: assets/dart_dark-android.png
@@ -115,7 +114,7 @@ flutter_native_splash:
 
   # hide notif bar on android. ios already hides it by default.
   # Has no effect in web since web has no notification bar.
-  fullscreen: true                # default false
+    #fullscreen: true                # default false
     # if you dont want to hide notif bar, for android just set this to false,
     # but for ios, add this to your flutter main():
     # WidgetsFlutterBinding.ensureInitialized();
@@ -136,9 +135,12 @@ flutter_native_splash:
 
   #! ANDROID 12+ configuration:
   android_12:
-    # background color
-    color: "#42a5f5"
-    # color_dark: "#042a49"
+    color: "202020"
+    image: assets/images/splash.png
+    branding: assets/images/pranding.png
+    color_dark: "202020"
+    image_dark: assets/images/splash.png
+    branding_dark: assets/images/pranding.png
 
     # center-logo
     # If this parameter is not specified, the app's launcher icon will be used instead.
@@ -150,10 +152,12 @@ flutter_native_splash:
     # image_dark: assets/images/logo/logo-splash2.png
 
     # center-logo background color
-    icon_background_color: "#111111"
+    # icon_background_color: "202020"
     # icon_background_color_dark: "#eeeeee"
 
     # branding:
     # The branding image dimensions must be 800x320 px.
     #branding:      assets/dart.png
-    #branding_dark: assets/dart_dark.pnging_dark: assets/images/route_logo.png
+    #branding_dark: assets/dart_dark.pnging_dark: assets/images/route_logo.png,
+
+

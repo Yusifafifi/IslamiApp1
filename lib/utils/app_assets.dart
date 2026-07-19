@@ -17,4 +17,16 @@ class AppAssets {
   static const String backgrLeft = 'assets/images/backgroleft.png';
   static const String backgrRight = 'assets/images/backgroright.png';
   static const String backgrBotom = 'assets/images/backgrobotom.png';
+  static const String backgrHadeth1 = 'assets/images/backgr_hadeth.png';
+  static const String sebhaIcon = 'assets/images/sebhabody2.png';
+  static const String sebhaCo = 'assets/images/sepha.png';
+  static const String sounde = 'assets/images/sound.png';
+  static const String play = 'assets/images/play.png';
+  static const String noSound = 'assets/images/nosound.png';
+  static const String bgRadio = 'assets/images/sund.png';
+  static const String bgTime1 = 'assets/images/bgtime.png';
+  static const String bg2time = 'assets/images/bg2time.png';
+  static const String volume = 'assets/images/volume.png';
+  static const String azkar = 'assets/images/azkar.png';
+  static const String azkarNi = 'assets/images/azkar_ni.png';
 }
